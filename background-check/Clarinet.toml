@@ -1,0 +1,11 @@
+[project]
+name = "background-check"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.check-services]
+path = "contracts/check-services.clar"
+depends_on = []
